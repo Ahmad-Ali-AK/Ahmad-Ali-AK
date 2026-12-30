@@ -47,10 +47,19 @@ I'm **Ahmed Ali** — a Rust developer, systems & infrastructure engineer, and L
 ### GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ahmad-Ali-AK&show_icons=true&theme=transparent&hide_border=true" alt="Ahmad-Ali-AK GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ahmad-Ali-AK&layout=compact&theme=transparent&hide_border=true" alt="Ahmad-Ali-AK Top Languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
+    <img height="165" src="./assets/stats-light.svg" alt="Ahmad-Ali-AK GitHub Stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/top-langs-dark.svg" />
+    <img height="165" src="./assets/top-langs-light.svg" alt="Ahmad-Ali-AK Top Languages" />
+  </picture>
 </p>
 
 <p align="center">
-  <img height="165" src="https://streak-stats.demolab.com/?user=Ahmad-Ali-AK&theme=transparent&hide_border=true" alt="Ahmad-Ali-AK GitHub Streak" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/streak-dark.svg" />
+    <img height="165" src="./assets/streak-light.svg" alt="Ahmad-Ali-AK GitHub Streak" />
+  </picture>
 </p>
