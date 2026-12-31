@@ -2,9 +2,9 @@
 
 [![Rustyard crew: Rigger](https://rustyard.store/crew/rigger.svg)](https://github.com/rustyardorg/rustyard/pulls?q=is%3Apr+is%3Amerged+author%3AAhmad-Ali-AK)
 
-**Sysadmin & Rust tinkerer automating everything except my 530 Elo chess blunders.**
+**Sysadmin & Rust tinkerer automating everything except my 630 Elo chess blunders.**
 
-I'm **Ahmed Ali** — a Rust developer, systems & infrastructure engineer, and Linux/Android tinkerer based in Pakistan. By day I handle rack & server management, networking, VMs, and monitoring/observability pipelines with OpenSearch; by night I build lightweight cross-platform desktop utilities in Rust and ship them through automated CI/CD workflows.
+I'm **Ahmed Ali** — a Python and Rust developer, systems & infrastructure engineer, and Linux/Android tinkerer based in Pakistan. By day I handle rack & server management, networking, VMs, and monitoring/observability pipelines with OpenSearch; by night I build lightweight cross-platform desktop utilities in Rust and ship them through automated CI/CD workflows.
 
 ---
 
