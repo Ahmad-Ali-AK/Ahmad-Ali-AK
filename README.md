@@ -2,6 +2,8 @@
 
 [![Rustyard crew: Rigger](https://rustyard.store/crew/rigger.svg)](https://github.com/rustyardorg/rustyard/pulls?q=is%3Apr+is%3Amerged+author%3AAhmad-Ali-AK)
 
+**Sysadmin & Rust tinkerer automating everything except my 530 Elo chess blunders.**
+
 I'm **Ahmed Ali** — a Rust developer, systems & infrastructure engineer, and Linux/Android tinkerer based in Pakistan. By day I handle rack & server management, networking, VMs, and monitoring/observability pipelines with OpenSearch; by night I build lightweight cross-platform desktop utilities in Rust and ship them through automated CI/CD workflows.
 
 ---
@@ -10,7 +12,7 @@ I'm **Ahmed Ali** — a Rust developer, systems & infrastructure engineer, and L
 
 | Project | Description | CI Status |
 | :--- | :--- | :--- |
-| **[Rusty-Shot](https://github.com/Ahmad-Ali-AK/Rusty-Shot)** | Cross-platform, Windows 10-styled screenshot utility written in Rust with a `Ctrl+Shift+V` global shortcut, system tray integration, minimize-to-tray behavior, Windows auto-start, update checker, and automated GitHub Actions builds (`.exe`, `.deb`, `.AppImage`). | [![Rusty-Shot CI](https://github.com/Ahmad-Ali-AK/Rusty-Shot/actions/workflows/release.yml/badge.svg)](https://github.com/Ahmad-Ali-AK/Rusty-Shot/actions/workflows/release.yml) |
+| **[Rusty-Shot](https://github.com/Ahmad-Ali-AK/Rusty-Shot)** | Windows 10-styled screenshot utility written in Rust with a `Ctrl+Shift+V` global shortcut, system tray integration, minimize-to-tray behavior, Windows auto-start, update checker, and automated GitHub Actions builds (`.exe`, `.deb`, `.AppImage`). | [![Rusty-Shot CI](https://github.com/Ahmad-Ali-AK/Rusty-Shot/actions/workflows/release.yml/badge.svg)](https://github.com/Ahmad-Ali-AK/Rusty-Shot/actions/workflows/release.yml) |
 | **[LitePlay-](https://github.com/Ahmad-Ali-AK/LitePlay-)** | Lightweight media player built with Rust, GTK4, and `libmpv`, shipped via automated GitHub Actions releases (with build provenance attestation) and packaged in the [Rustyard](https://github.com/rustyardorg/rustyard) registry. | [![LitePlay- CI](https://github.com/Ahmad-Ali-AK/LitePlay-/actions/workflows/release.yml/badge.svg)](https://github.com/Ahmad-Ali-AK/LitePlay-/actions/workflows/release.yml) |
 | **[ClipIT](https://github.com/Ahmad-Ali-AK/ClipIT)** | Open-source Rust desktop utility packaged with an application manifest in the [Rustyard](https://github.com/rustyardorg/rustyard) registry. | [![ClipIT CI](https://github.com/Ahmad-Ali-AK/ClipIT/actions/workflows/release.yml/badge.svg)](https://github.com/Ahmad-Ali-AK/ClipIT/actions/workflows/release.yml) |
 | **[Rusty-Clipper](https://github.com/Ahmad-Ali-AK/Rusty-Clipper)** | Rust project with automated tag-driven GitHub Actions release packaging. | — |
